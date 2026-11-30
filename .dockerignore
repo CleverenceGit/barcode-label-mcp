@@ -1,0 +1,11 @@
+node_modules
+dist
+test
+.git
+.github
+claude-plugin
+.claude-plugin
+assets
+*.tgz
+.env
+.npmrc
